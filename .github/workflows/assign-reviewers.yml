@@ -15,7 +15,7 @@ jobs:
     if: github.repository == 'open-telemetry/opentelemetry-demo'
     runs-on: ubuntu-latest
     steps:
-      - uses: dyladan/component-owners@main
+      - uses: dyladan/component-owners@d66f135510221a6915c8e27263e8b1c4a08b2d1c # main
         with:
           # using this action to request review only (not assignment)
           assign-owners: false
